@@ -1,0 +1,114 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #ffcccc, #ff6666); /* Valentine's red/pink gradient */
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    overflow-x: hidden;
+    position: relative; /* For absolute positioning of movable buttons */
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+h1 {
+    color: #cc0000; /* Deep red for Valentine's */
+    font-size: 2em;
+}
+
+input {
+    padding: 10px;
+    font-size: 1em;
+    border: 2px solid #cc0000;
+    border-radius: 5px;
+    margin: 10px 0;
+    width: 80%;
+}
+
+button {
+    background-color: #cc0000; /* Valentine's red */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 5px;
+    position: relative; /* For movability */
+}
+
+button:hover {
+    background-color: #990000; /* Darker red on hover */
+}
+
+#noBtn {
+    background-color: #999; /* Gray to make it less appealing */
+    transition: all 0.8s ease; /* Slower movement */
+}
+
+#noBtn:hover {
+    background-color: #777;
+}
+
+.movable {
+    position: absolute; /* Allows movement */
+}
+
+.hidden {
+    display: none;
+}
+
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+#message1 { animation-delay: 0.5s; }
+#message2 { animation-delay: 1.5s; }
+#message3 { animation-delay: 2.5s; }
+
+#buttons { animation-delay: 3s; }
+
+#proposal {
+    margin-top: 20px;
+    font-style: italic;
+    color: #cc0000;
+}
+
+#message1, #message2, #message3 {
+    font-size: 1.2em;
+    line-height: 1.5;
+    margin: 10px 0;
+}
+
+#response {
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: #cc0000;
+}
+
+.suggestion-fade {
+    opacity: 0;
+    animation: suggestionFade 1s ease-in-out forwards;
+}
+
+@keyframes suggestionFade {
+    to {
+        opacity: 1;
+    }
+}
